@@ -133,3 +133,13 @@ I'm always excited to connect with developers, collaborate on interesting projec
   <br/>
   ⭐ Thanks for visiting my profile! Let's build something amazing together.
 </p>
+
+
+## 📊 Repository Statistics
+
+<p align="center">
+  <img
+    src="https://quickchart.io/chart?width=500&height=280&c={type:'doughnut',data:{labels:['Public Repositories','Private Repositories'],datasets:[{data:[PUBLIC_COUNT,PRIVATE_COUNT],backgroundColor:['%233B82F6','%238B5CF6'],borderWidth:0}]},options:{plugins:{legend:{position:'bottom',labels:{color:'white'}},title:{display:true,text:'Repository Distribution',color:'white'}}}}"
+    alt="Public and Private Repository Distribution"
+  />
+</p>
